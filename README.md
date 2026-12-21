@@ -35,6 +35,14 @@ The Shipyard lists accessible designs, fittings and undercrew from the world’s
 
 Older public release URLs have been retired. Use the latest manifest above. Contributors working from an older clone should save local edits separately and clone the repository again to avoid reintroducing removed files.
 
+## Battle maps
+
+As GM, open **Scenes → Wildsea Maps**, choose a map and click **Create Scene**. Each click creates a new inactive scene. Activate it from the Scenes directory when you're ready. The maps have no walls or lights, and token vision starts off.
+
+Choose **Crown Crossing** for a treetop junction, **Sawprow** for boarding actions, **Common Floor** for an empty timber surface, **Hanging Wharf** for a trading platform or **Drowned Courtyard** for overgrown ruins.
+
+All five are original AI-generated, gridless WebP backgrounds in `systems/wildsea/assets/maps/`. Each measures 1536 × 1024 pixels. The optional Foundry grid fits 24 × 16 squares at 64 pixels each. The maps work without the private library.
+
 ## Pause screen
 
 In **Configure Settings → The Wildsea**, the GM can choose **The Rusted Compass**, **Riding the Verdancy** (default) or **The Firefly** under **Pause screen**. The illustration changes for the table when the GM saves. Each player can turn off **Animate pause screen** on their device. The overlay also respects the operating system’s reduced motion preference.

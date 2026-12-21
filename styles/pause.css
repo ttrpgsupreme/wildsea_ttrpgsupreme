@@ -12,7 +12,7 @@ body[data-wildsea-pause] #pause.paused {
   animation: none;
   isolation: isolate;
   pointer-events: none;
-  background: radial-gradient(ellipse 23em 13em, #0b1e1acc, transparent);
+  background: none;
 }
 
 body[data-wildsea-pause] #pause.paused img {
@@ -40,9 +40,13 @@ body[data-wildsea-pause] #pause.paused figcaption {
   color: #fff3cc;
   letter-spacing: .115em;
   text-align: center;
-  text-shadow: 0 2px 4px #061b13;
+  /* Keep contrast on light maps without painting a rectangle behind the text. */
+  paint-order: stroke fill;
+  -webkit-text-stroke: .065em #0b211a;
+  text-shadow: 0 2px 3px #061b13, 0 0 8px #061b13;
+  filter: drop-shadow(0 1px 2px #061b13);
   overflow-wrap: anywhere;
-  background: linear-gradient(90deg, transparent, #0b211af5 14% 86%, transparent);
+  background: none;
 }
 
 body[data-wildsea-pause] #pause figcaption::before,
@@ -73,22 +77,6 @@ body[data-wildsea-pause="compass"] #pause.paused::before {
 body[data-wildsea-pause="ship"] #pause {
   --emblem: url(../assets/pause/ship.webp);
   --drift: wildsea-swell 5.6s ease-in-out infinite;
-}
-body[data-wildsea-pause="ship"] #pause.paused figcaption {
-  margin-top: -.27em;
-  padding-inline: 2em;
-  color: #163126;
-  font-weight: 600;
-  text-shadow: 0 1px #fff6ce;
-  background:
-    linear-gradient(90deg, #83512b, #f1cf8c 12%, #ae733b 14%, transparent 18% 82%, #ae733b 86%, #f1cf8c 88%, #83512b),
-    repeating-linear-gradient(174deg, #8956150b 0 1px, transparent 1px 3px),
-    linear-gradient(#c18a50, #f9e0ab 10%, #f6deb1 88%, #b97f40);
-  clip-path: polygon(0 19%,12% 12%,14% 0,45% 5%,85% 1%,88% 15%,100% 9%,96% 44%,100% 87%,87% 81%,85% 98%,49% 94%,14% 100%,12% 80%,0 91%,4% 55%);
-}
-body[data-wildsea-pause="ship"] #pause figcaption::before,
-body[data-wildsea-pause="ship"] #pause figcaption::after {
-  display: none;
 }
 body[data-wildsea-pause="firefly"] #pause {
   --emblem: url(../assets/pause/firefly.webp);

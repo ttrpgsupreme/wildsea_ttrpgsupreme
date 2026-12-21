@@ -19,6 +19,7 @@ import { setupEnrichers } from './system/enrichers.js'
 import { runMigrations } from './system/migrations.js'
 import { registerImporter } from './system/importer/menu.js'
 import { registerDeck, openDeck } from './system/deck.js'
+import { registerMaps } from './system/maps.js'
 
 import * as WildseaTracks from './system/applications/tracks/index.js'
 
@@ -34,6 +35,7 @@ Hooks.once('init', () => {
   CONFIG.wildsea = WILDSEA
   game.wildsea = {}
   registerDeck()
+  registerMaps()
 
   WildseaTracks.setup()
 

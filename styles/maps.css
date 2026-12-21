@@ -1,0 +1,95 @@
+#ws-maps {
+  width: min(920px, 95vw);
+  max-height: 94vh;
+  margin: auto;
+  padding: 0;
+  pointer-events: auto;
+  color: #fff4d7;
+  background: #132b25;
+  border: 1px solid #c6a467;
+  border-radius: 7px;
+  box-shadow: 0 12px 48px #000a;
+  font: 15px Georgia, serif;
+}
+#ws-maps::backdrop { background: #061411ab; }
+#ws-maps header, #ws-maps footer, #ws-maps label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+#ws-maps header, #ws-maps footer { padding: 12px 18px; }
+#ws-maps header { background: #214036; border-bottom: 1px solid #ac955e; }
+#ws-maps strong, #ws-maps button {
+  font: 500 23px/1 Teko, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .035em;
+  color: inherit;
+}
+#ws-maps strong { font-size: 30px; padding-top: 4px; }
+#ws-maps button {
+  cursor: pointer;
+  border: 1px solid transparent;
+  background: transparent;
+  width: auto;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: none;
+  text-shadow: none;
+}
+#ws-maps main {
+  display: grid;
+  grid-template-columns: 246px 1fr;
+  gap: 14px;
+  padding: 16px;
+  background: #0d201c;
+}
+#ws-maps nav { display: grid; gap: 6px; }
+#ws-maps nav button {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  font-size: 20px;
+  padding: 5px;
+  background: #203b33;
+}
+#ws-maps small {
+  display: block;
+  margin-top: 3px;
+  font: 13px/1.2 Georgia, serif;
+  text-transform: none;
+  letter-spacing: normal;
+  color: #d4d9c6;
+}
+#ws-maps img { width: 78px; border: none; border-radius: 2px; display: block; }
+#ws-maps figure { position: relative; margin: 0; align-self: center; }
+#ws-maps figure img { width: 100%; aspect-ratio: 3/2; }
+#ws-maps figure.square::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(#100c0670 1px, transparent 1px), linear-gradient(90deg, #100c0670 1px, transparent 1px);
+  background-size: calc(100% / 24) calc(100% / 16);
+}
+#ws-maps nav button[aria-pressed=true], #ws-maps button:hover, #ws-maps button:focus-visible {
+  background: #395947;
+  border-color: #ebc379;
+}
+#ws-maps footer button { color: #142b24; background: #edc67e; padding: 9px 18px 5px; }
+#ws-maps footer button:hover { background: #ffdf9d; }
+@media (max-width: 760px) {
+  #ws-maps main { grid-template-columns: 100%; }
+  #ws-maps nav { display: flex; overflow-x: auto; }
+  #ws-maps nav button { flex: none; }
+  #ws-maps footer { flex-wrap: wrap; }
+}
+#ws-maps input[type=checkbox] {
+  appearance: auto;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #edc67e;
+}
+#ws-maps input[type=checkbox]::before, #ws-maps input[type=checkbox]::after { content: none; }
