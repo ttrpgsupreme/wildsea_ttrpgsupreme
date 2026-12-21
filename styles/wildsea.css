@@ -1260,3 +1260,52 @@ a.inline-roll.unstyled {
 .track-panel .track-list .track .slots .break:last-child {
   display: none;
 }
+
+/* Wildsea form groups use light paper even when Foundry uses its dark theme. */
+.dialog-content .wildsea:has(.form-group) {
+  background: #f7f5ec;
+  border-radius: 5px;
+  padding: 12px;
+  gap: 10px;
+}
+.wildsea .form-group {
+  --color-form-label: #233c32;
+  --color-form-hint: #425447;
+  color: #233c32;
+  text-shadow: none;
+}
+.dialog:has(.dialog-content .wildsea .form-group) .form-footer button {
+  font-size: 1.125rem;
+}
+.wildsea .form-group > label {
+  color: #233c32;
+  font-size: 0.94rem;
+  font-variant: normal;
+  line-height: 1.4;
+}
+.wildsea .form-group .form-fields :is(input[type='text'], input[type='number'], select, textarea) {
+  color-scheme: light;
+  --input-text-color: #182d25;
+  --input-placeholder-color: #586359;
+  --input-focus-outline-color: #30624d;
+  color: #182d25;
+  background-color: #fffef9;
+  border: 1px solid #79867a;
+  border-radius: 4px;
+  clip-path: none;
+  font-size: 0.94rem;
+  padding-inline: 8px;
+}
+.wildsea .form-group .form-fields :is(input, textarea)::placeholder {
+  color: #586359;
+  opacity: 1;
+}
+.wildsea .form-group .form-fields :is(input, select, textarea):focus {
+  outline: 2px solid #30624d;
+  outline-offset: 1px;
+  box-shadow: none;
+}
+.wildsea .form-group select :is(option, optgroup) {
+  color: #182d25;
+  background: #fffef9;
+}

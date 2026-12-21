@@ -18,11 +18,11 @@
       "discord": "Mutex"
     }
   ],
-  "version": "0.6.0",
+  "version": "0.6.1",
   "url": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme",
   "bugs": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme/issues",
   "manifest": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme/releases/latest/download/system.json",
-  "download": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme/releases/download/v0.6.0/wildsea-0.6.0.zip",
+  "download": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme/releases/download/v0.6.1/wildsea-0.6.1.zip",
   "compatibility": {
     "minimum": "13",
     "verified": "14",
