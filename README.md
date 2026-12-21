@@ -35,6 +35,10 @@ The Shipyard lists accessible designs, fittings and undercrew from the world’s
 
 Older public release URLs have been retired. Use the latest manifest above. Contributors working from an older clone should save local edits separately and clone the repository again to avoid reintroducing removed files.
 
+## Pause screen
+
+In **Configure Settings → The Wildsea**, the GM can choose **The Rusted Compass**, **Riding the Verdancy** (default) or **The Firefly** under **Pause screen**. The illustration changes for the table when the GM saves. Each player can turn off **Animate pause screen** on their device. The overlay also respects the operating system’s reduced motion preference.
+
 ## Character and ship portraits
 
 On an existing sheet, choose **Edit portrait** under the name. Browse Foundry files or enter an image path. Saving changes only the actor’s portrait. File browsing depends on the permissions your GM has granted.

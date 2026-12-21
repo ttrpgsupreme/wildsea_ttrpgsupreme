@@ -212,6 +212,17 @@
     }
   },
   "SETTINGS": {
+    "pauseStyle": {
+      "label": "Pause screen",
+      "hint": "Choose the illustration everyone sees when the game pauses.",
+      "compass": "The Rusted Compass",
+      "ship": "Riding the Verdancy",
+      "firefly": "The Firefly"
+    },
+    "pauseMotion": {
+      "label": "Animate pause screen",
+      "hint": "Play subtle motion on this device. Reduced motion in your operating system takes priority."
+    },
     "showBurnTooltip": {
       "label": "Burn Tooltup",
       "hint": "Show the Track Burn tooltip on hover."

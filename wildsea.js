@@ -1,4 +1,4 @@
-import { WILDSEA, registerSystemSettings } from './system/config.js'
+import { WILDSEA, registerSystemSettings, applyPauseSettings } from './system/config.js'
 import {
   loadHandlebarsHelpers,
   loadHandlebarsPartials,
@@ -62,6 +62,7 @@ Hooks.once('init', () => {
 })
 
 Hooks.once('ready', () => {
+  applyPauseSettings()
   runMigrations()
   game.wildsea.dicePool = new WildseaDicePool()
 })

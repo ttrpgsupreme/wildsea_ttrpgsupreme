@@ -87,7 +87,39 @@ WILDSEA.adversarySizes = {
   swarm: 'wildsea.swarm',
 }
 
+export function applyPauseSettings() {
+  // Foundry recreates the pause figure on render. Keep preferences on its parent document.
+  const body = document.body
+  if (!body) return
+  body.dataset.wildseaPause = game.settings.get('wildsea', 'pauseStyle')
+  body.classList.toggle('wildsea-still', !game.settings.get('wildsea', 'pauseMotion'))
+}
+
 export const registerSystemSettings = () => {
+  game.settings.register('wildsea', 'pauseStyle', {
+    name: 'SETTINGS.pauseStyle.label',
+    hint: 'SETTINGS.pauseStyle.hint',
+    scope: 'world',
+    config: true,
+    type: String,
+    choices: {
+      compass: 'SETTINGS.pauseStyle.compass',
+      ship: 'SETTINGS.pauseStyle.ship',
+      firefly: 'SETTINGS.pauseStyle.firefly',
+    },
+    default: 'ship',
+    onChange: applyPauseSettings,
+  })
+  game.settings.register('wildsea', 'pauseMotion', {
+    name: 'SETTINGS.pauseMotion.label',
+    hint: 'SETTINGS.pauseMotion.hint',
+    scope: 'client',
+    config: true,
+    type: Boolean,
+    default: true,
+    onChange: applyPauseSettings,
+  })
+
   game.settings.register('wildsea', 'showBurnTooltip', {
     config: true,
     scope: 'client',

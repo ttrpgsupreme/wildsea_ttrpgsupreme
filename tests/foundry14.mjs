@@ -70,9 +70,24 @@ foundry.applications = {
   },
 }
 await import('../wildsea.js')
-globalThis.document = { querySelector: () => null }
+const bodyClasses = new Set()
+globalThis.document = {
+  querySelector: () => null,
+  body: {
+    dataset: {},
+    classList: { toggle: (name, on) => on ? bodyClasses.add(name) : bodyClasses.delete(name) },
+  },
+}
 hooks.get('init')()
 hooks.get('ready')()
+assert.equal(document.body.dataset.wildseaPause, 'ship')
+assert.equal(bodyClasses.has('wildsea-still'), false)
+const { applyPauseSettings } = await import('../system/config.js')
+defaults.set('pauseStyle', 'firefly')
+defaults.set('pauseMotion', false)
+applyPauseSettings()
+assert.equal(document.body.dataset.wildseaPause, 'firefly')
+assert.equal(bodyClasses.has('wildsea-still'), true)
 const { Actor: actors, Item: items } = json('template.json')
 for (const type of [...actors.types, ...items.types, 'journal']) assert.ok(sheets.has(type), type)
 const controls = { tokens: { tools: {} } }

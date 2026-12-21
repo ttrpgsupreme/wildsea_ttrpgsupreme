@@ -1,0 +1,139 @@
+/* Keep Foundry in control of visibility, stacking and localized caption text.
+   The original image also has a content override in the illustrated module. */
+body[data-wildsea-pause] #pause.paused {
+  --size: min(2.9vw, 2.8vh, 13px);
+  font-size: var(--size);
+  height: 25em;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+  padding: 0;
+  gap: 0;
+  animation: none;
+  isolation: isolate;
+  pointer-events: none;
+  background: radial-gradient(ellipse 23em 13em, #0b1e1acc, transparent);
+}
+
+body[data-wildsea-pause] #pause.paused img {
+  display: none;
+  content: none;
+  animation: none;
+}
+
+body[data-wildsea-pause] #pause.paused::before {
+  content: '';
+  width: 30em;
+  height: 17em;
+  flex: none;
+  background: var(--emblem) center bottom / contain no-repeat;
+  filter: drop-shadow(0 3px 4px #06130ed9);
+  transform-origin: 50% 60%;
+}
+
+body[data-wildsea-pause] #pause.paused figcaption {
+  position: relative;
+  margin: 0;
+  padding: .28em 1.7em .08em;
+  max-width: 94vw;
+  font: 500 clamp(20px, min(3.3em, 7vw), 44px) / 1.1 Teko, sans-serif;
+  color: #fff3cc;
+  letter-spacing: .115em;
+  text-align: center;
+  text-shadow: 0 2px 4px #061b13;
+  overflow-wrap: anywhere;
+  background: linear-gradient(90deg, transparent, #0b211af5 14% 86%, transparent);
+}
+
+body[data-wildsea-pause] #pause figcaption::before,
+body[data-wildsea-pause] #pause figcaption::after {
+  content: '';
+  position: absolute;
+  width: 1em;
+  height: .24em;
+  top: 44%;
+  left: .38em;
+  background: #eaba63;
+  clip-path: polygon(0 50%,12% 0,23% 40%,100% 40%,100% 60%,23% 60%,12% 100%);
+}
+
+body[data-wildsea-pause] #pause figcaption::after {
+  left: auto;
+  right: .38em;
+  transform: rotate(180deg);
+}
+
+body[data-wildsea-pause="compass"] #pause {
+  --emblem: url(../assets/pause/compass.webp);
+  --drift: wildsea-bearing 8s ease-in-out infinite;
+}
+body[data-wildsea-pause="compass"] #pause.paused::before {
+  transform-origin: 52% 51%;
+}
+body[data-wildsea-pause="ship"] #pause {
+  --emblem: url(../assets/pause/ship.webp);
+  --drift: wildsea-swell 5.6s ease-in-out infinite;
+}
+body[data-wildsea-pause="ship"] #pause.paused figcaption {
+  margin-top: -.27em;
+  padding-inline: 2em;
+  color: #163126;
+  font-weight: 600;
+  text-shadow: 0 1px #fff6ce;
+  background:
+    linear-gradient(90deg, #83512b, #f1cf8c 12%, #ae733b 14%, transparent 18% 82%, #ae733b 86%, #f1cf8c 88%, #83512b),
+    repeating-linear-gradient(174deg, #8956150b 0 1px, transparent 1px 3px),
+    linear-gradient(#c18a50, #f9e0ab 10%, #f6deb1 88%, #b97f40);
+  clip-path: polygon(0 19%,12% 12%,14% 0,45% 5%,85% 1%,88% 15%,100% 9%,96% 44%,100% 87%,87% 81%,85% 98%,49% 94%,14% 100%,12% 80%,0 91%,4% 55%);
+}
+body[data-wildsea-pause="ship"] #pause figcaption::before,
+body[data-wildsea-pause="ship"] #pause figcaption::after {
+  display: none;
+}
+body[data-wildsea-pause="firefly"] #pause {
+  --emblem: url(../assets/pause/firefly.webp);
+  --drift: wildsea-hover 6s ease-in-out infinite;
+}
+body[data-wildsea-pause="firefly"] #pause.paused::before {
+  width: 19em;
+  height: 11em;
+  margin-bottom: 1em;
+}
+body[data-wildsea-pause="firefly"] #pause.paused::after {
+  content: '';
+  position: absolute;
+  top: 53%;
+  left: 50%;
+  width: .25em;
+  height: .25em;
+  color: #ffda77;
+  border-radius: 50%;
+  box-shadow: 0 0 3em 1.6em #ffae0077, -11em -2em, -6em 1em, 8em .2em,
+    9em -6em, -4em -8em, 4em -7em, -8em -6em, 11em -3em, 5em -1em;
+  filter: drop-shadow(0 0 4px #ffc833);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  body[data-wildsea-pause]:not(.wildsea-still) #pause.paused::before {
+    animation: var(--drift);
+  }
+  body[data-wildsea-pause="firefly"]:not(.wildsea-still) #pause.paused::after {
+    animation: wildsea-glow 3s ease-in-out infinite;
+  }
+}
+@keyframes wildsea-bearing {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+@keyframes wildsea-swell {
+  0%, 100% { transform: translateY(.18em) rotate(-1deg); }
+  50% { transform: translateY(-.25em) rotate(1deg); }
+}
+@keyframes wildsea-hover {
+  0%, 100% { transform: translate(-.2em, .1em) rotate(-1deg); }
+  50% { transform: translate(.2em, -.35em) rotate(1deg); }
+}
+@keyframes wildsea-glow {
+  0%, 100% { opacity: .4; transform: translateY(.12em); }
+  50% { opacity: 1; transform: translateY(-.28em); }
+}

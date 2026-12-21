@@ -714,7 +714,7 @@ class Deck {
         <div class="wj-duo">${field('Destination', 'dest', '')}${field('Progress boxes · Firefly only', 'len', 6, 'number')}</div>
         <div class="wj-hint">${glyph('Chart')}<span>A short route takes fewer boxes. Allow more for detours or difficult terrain. ${this.ref(71)}</span></div>
         <footer>${back()}${btn('Assign stations →', () => step(1), 'primary')}</footer></div>
-        <div data-step="1" hidden>${heading('Who’s on duty?', 'Use different sailors at the helm and on watch. You can assign them later.')}
+        <div data-step="1" hidden>${heading('Who’s on duty?', 'Choose one sailor to steer and another to keep watch. You can fill both roles later.')}
          ${stationFields()}<footer>${btn('← Course', () => step(0))}${btn('Review voyage →', () => step(2), 'primary')}</footer></div>
         <div data-step="2" hidden><div class="wj-review"></div>
         <footer>${btn('← Stations', () => step(1))}${btn('Depart', depart, 'primary')}</footer></div></div>`
@@ -825,7 +825,7 @@ class Deck {
      ${
        canDiscover
          ? `<details><summary>Discover · ${esc(watcher.name)}</summary><p>Spend one chart and one whisper to describe a discovery. ${this.ref(74)}</p>${group(supplies('chart'), supplies('whisper'), field('Discovery', 'discovery'))}${btn('Record discovery', () => resolve(true), 'primary')}</details>`
-         : '<p class="wj-mute">A discovery requires a chart and a whisper in the lookout’s inventory, and permission to use both.</p>'
+         : '<p class="wj-mute">To make a discovery, you need permission to use both items in the lookout’s inventory — one chart and one whisper.</p>'
      }`
     const done = phase === 'arrived'
     const next = done
@@ -1243,7 +1243,7 @@ class Deck {
     return (
       heading(
         'Milestone project',
-        'Spend up to three minor milestones or one major per montage task. A major marks three boxes.',
+        'For each montage task, spend 1–3 minor milestones or 1 major milestone. A major marks three boxes.',
       ) +
       (project
         ? `<article>${heading(project.title)}${line(progress(project.value, project.max))}

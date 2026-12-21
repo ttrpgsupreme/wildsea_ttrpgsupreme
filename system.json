@@ -8,11 +8,11 @@
       "url": "https://github.com/ttrpgsupreme"
     }
   ],
-  "version": "0.6.3",
+  "version": "0.6.4",
   "url": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme",
   "bugs": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme/issues",
   "manifest": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme/releases/latest/download/system.json",
-  "download": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme/releases/download/v0.6.3/wildsea-0.6.3.zip",
+  "download": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme/releases/download/v0.6.4/wildsea-0.6.4.zip",
   "compatibility": {
     "minimum": "13",
     "verified": "14",
@@ -31,6 +31,7 @@
   "styles": [
     "styles/wildsea.css",
     "styles/portrait.css",
+    "styles/pause.css",
     "styles/deck.css",
     "styles/journal.css"
   ],

@@ -32,7 +32,7 @@ export function advance(project, milestones) {
     (major && milestones.length > 1)
   )
     throw Error(
-      'Use one major milestone or up to three minor milestones per task.',
+      'Each task accepts either 1 major milestone or 1–3 minor milestones.',
     )
   const value = project.value + (major ? 3 : milestones.length)
   return { ...project, value: Math.min(value, project.max) }
