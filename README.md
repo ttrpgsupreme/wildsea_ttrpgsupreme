@@ -35,9 +35,17 @@ The Shipyard lists accessible designs, fittings and undercrew from the world’s
 
 Older public release URLs have been retired. Use the latest manifest above. Contributors working from an older clone should save local edits separately and clone the repository again to avoid reintroducing removed files.
 
-## Crew Deck and charts
+## Crew Journal
 
-Open the compass under Token controls, select a ship and choose **Chart**. Ship owners can mark discoveries, attach notes and Foundry document UUIDs, and record a route. Observers can inspect the chart. All pins and annotations are shared with ship observers, including those in shaded areas. Keep GM secrets elsewhere.
+Open **Journals → Crew Journal** or use the compass under Token controls. Select the ship in the header. The journal works directly with your actors, so you don’t need to create a journal entry. Character and ship creation stay on their respective sheets.
+
+**Journey** starts with a destination and journey length. Assign stations, review the crew and depart. During the voyage, choose a helm action and follow the watch prompt. Use **Stations** to change assignments and **Captain’s log** to review earlier watches. The Firefly handles private threat rolls. Give observers access to view the ship and owners access to operate it.
+
+**Shipyard** opens on **Refit**. Check the stake budget, filter by component type or search by name. Select a part to compare ratings, net cost and remaining stakes. Review any replacement before confirming installation. Use **Installed**, **Repairs** and **Garden** to manage the ship between journeys.
+
+For a hotbar shortcut, create a Script macro with `game.wildsea.openDeck(null, 'Journey')` or `game.wildsea.openDeck(null, 'Shipyard')`.
+
+On **Chart**, ship owners can mark discoveries, attach notes and Foundry document UUIDs, and record a route. All pins and annotations are shared with ship observers, including those in shaded areas. Keep GM secrets elsewhere.
 
 
 ## Credits and rights

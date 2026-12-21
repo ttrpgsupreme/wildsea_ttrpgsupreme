@@ -85,7 +85,7 @@ Hooks.on('getSceneControlButtons', (controls) => {
   if (!tools) return
   tools.wildseaDeck = {
     name: 'wildseaDeck',
-    title: 'Crew deck',
+    title: 'Crew journal',
     icon: 'fa-solid fa-compass',
     order: Object.keys(tools).length,
     button: true,

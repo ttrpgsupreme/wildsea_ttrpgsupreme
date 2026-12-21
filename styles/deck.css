@@ -184,7 +184,6 @@
 #wildsea-deck input:not([type='checkbox']),
 #wildsea-deck select,
 #wildsea-deck button,
-.wildsea button.wd-launch,
 .wildsea button.wd-apply {
   font: 600 14px/1.3 system-ui;
   color: #17392f;
@@ -221,14 +220,12 @@
   padding: 11px 6px;
 }
 #wildsea-deck button.primary,
-.wildsea button.wd-launch,
 .wildsea button.wd-apply {
   background: #245142;
   color: #fff9e8;
 }
 #wildsea-deck button:hover,
 #wildsea-deck button.active,
-.wildsea button.wd-launch:hover,
 .wildsea button.wd-apply:hover {
   background: #e8ce91;
   color: #163c32;
