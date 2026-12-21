@@ -1,0 +1,59 @@
+{
+  "id": "wildsea",
+  "title": "The Wildsea (Unofficial, TTRPG Supreme)",
+  "description": "Crew deck, journeys, advancement, character and ship sheets, dice and GM PDF imports for The Wildsea",
+  "authors": [
+    {
+      "name": "demondownload",
+      "url": "https://dice.camp/@aniki21",
+      "discord": "demondownload",
+      "ko-fi": "demondownload"
+    },
+    {
+      "name": "Max Schreifels",
+      "discord": "ShadowyXP"
+    },
+    {
+      "name": "Dan Stricoff",
+      "discord": "Mutex"
+    }
+  ],
+  "version": "0.5.0",
+  "url": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme",
+  "bugs": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme/issues",
+  "manifest": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme/releases/latest/download/system.json",
+  "download": "https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme/releases/download/v0.5.0/wildsea-0.5.0.zip",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "media": [
+    {
+      "type": "setup",
+      "url": "systems/wildsea/assets/setup.webp",
+      "thumbnail": "systems/wildsea/assets/setup.webp"
+    }
+  ],
+  "esmodules": [
+    "wildsea.js"
+  ],
+  "styles": [
+    "styles/wildsea.css",
+    "styles/deck.css"
+  ],
+  "packs": [],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English (US)",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "uk",
+      "name": "Ukraine (UK)",
+      "path": "lang/uk.json"
+    }
+  ],
+  "initiative": "1d20"
+}

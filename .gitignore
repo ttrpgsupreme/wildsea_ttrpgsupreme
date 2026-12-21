@@ -1,0 +1,9 @@
+# Distribution files are generated at release time.
+/dist/
+/packs/
+*.zip
+*.pdf
+*.ldb
+*.bundle
+node_modules/
+wildsea-library/
