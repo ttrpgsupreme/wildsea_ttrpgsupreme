@@ -1,6 +1,7 @@
 import { WILDSEA } from '../config.js'
 import { clamp, clickModifiers } from '../helpers.js'
 import { renderDialog } from '../dialog.js'
+import { bindPortrait } from '../portrait.js'
 import SortableJS from '../lib/sortable.complete.esm.js'
 
 export default class WildseaActorSheet extends foundry.appv1.sheets.ActorSheet {
@@ -36,6 +37,7 @@ export default class WildseaActorSheet extends foundry.appv1.sheets.ActorSheet {
       }
     }
     super.activateListeners(html)
+    bindPortrait(this, html)
   }
 
   itemContextMenu = [

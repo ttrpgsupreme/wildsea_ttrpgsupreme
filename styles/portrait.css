@@ -1,0 +1,295 @@
+form.wildsea .ws-identity {
+  display: grid;
+  grid-template-columns: 86px minmax(0, 1fr);
+  gap: 6px;
+  align-items: stretch;
+}
+form.wildsea .ws-identity .ws-portrait-wrap {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(150deg, #f9f5e7, #dfdbc4);
+  border-radius: 5px;
+  border: 1px solid #a89b77;
+  overflow: hidden;
+}
+form.wildsea .ws-identity .ws-portrait-wrap img.ws-portrait {
+  width: 100%;
+  height: 94px;
+  object-fit: contain;
+  clip-path: none;
+  cursor: zoom-in;
+  background: transparent;
+  border: none;
+  padding: 2px;
+}
+form.wildsea .ws-identity .ws-portrait-wrap img.ws-portrait:hover {
+  filter: brightness(1.12);
+}
+form.wildsea .ws-nameplate {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  justify-content: center;
+  min-width: 0;
+}
+form.wildsea .ws-nameplate input#name {
+  background-color: #243d31;
+  color: #fff9e5;
+  font-size: clamp(22px, 2.2vw, 34px);
+  width: 100%;
+  height: 58px;
+}
+form.wildsea .ws-nameplate button.ws-art-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  clip-path: none;
+  border: 1px solid #92886d;
+  border-radius: 4px;
+  background: #fbf7eb;
+  color: #234132;
+  font:
+    500 18px/1 Teko,
+    sans-serif;
+  letter-spacing: 0.05em;
+  padding: 4px 6px 2px;
+  margin: 0;
+  height: 32px;
+  min-height: 0;
+  width: 100%;
+  text-transform: uppercase;
+}
+form.wildsea .ws-nameplate .ws-art-tab i {
+  font-size: 13px;
+  color: #94703a;
+}
+form.wildsea .ws-nameplate .ws-art-tab span {
+  font: 24px/1 Georgia;
+  transform: translateY(-2px);
+}
+form.wildsea .ws-nameplate .ws-art-tab:is(:hover, [aria-expanded='true']) {
+  background: #eadcb8;
+}
+form.wildsea .ws-identity[data-layout='1'] {
+  background:
+    linear-gradient(95deg, #f3eaca42 0%, #18332344 29%, #10291cee 65%),
+    repeating-radial-gradient(ellipse at 18% 48%, #a99d6533 0 1px, transparent 1px 9px),
+    linear-gradient(135deg, #857b48, #204637 55%, #122e23);
+  grid-template-columns: 38% minmax(0, 1fr);
+  border-radius: 6px;
+  border: 1px solid #96794c;
+  padding-right: 9px;
+}
+form.wildsea .ws-identity[data-layout='1'] .ws-portrait-wrap {
+  background: radial-gradient(
+    ellipse,
+    #fff8dfed 15%,
+    #f8f1d98a 55%,
+    transparent 75%
+  );
+  border: 0;
+}
+form.wildsea .ws-identity[data-layout='1'] .ws-portrait-wrap img.ws-portrait {
+  height: 152px;
+  filter: drop-shadow(0 3px 4px #13251e77);
+}
+form.wildsea .ws-identity[data-layout='1'] input#name {
+  background: none;
+  text-shadow: 0 2px 4px #000;
+  clip-path: none;
+  font-size: clamp(20px, 1.9vw, 30px);
+  text-align: center;
+  padding: 0;
+}
+form.wildsea .ws-identity[data-layout='2'] {
+  grid-template-columns: 1fr;
+  gap: 0;
+  background: #183528;
+  border-radius: 5px;
+  overflow: hidden;
+}
+form.wildsea .ws-identity[data-layout='2'] .ws-portrait-wrap {
+  background:
+    radial-gradient(ellipse at top, #fffef6, #e2d9bc),
+    #fbf6e4;
+  border-radius: 5px 5px 0 0;
+}
+form.wildsea .ws-identity[data-layout='2'] .ws-portrait-wrap img.ws-portrait {
+  height: 225px;
+  filter: drop-shadow(0 4px 5px #293e3433);
+}
+form.wildsea .ws-identity[data-layout='2'] .ws-nameplate {
+  flex-direction: row;
+  align-items: center;
+  padding: 3px 8px;
+}
+form.wildsea .ws-identity[data-layout='2'] input#name {
+  height: 42px;
+  background: none;
+  clip-path: none;
+  font-size: 26px;
+}
+form.wildsea .ws-identity[data-layout='2'] .ws-art-tab {
+  width: auto;
+  white-space: nowrap;
+  font-size: 15px;
+}
+form.wildsea .ws-identity[data-layout='2'] .ws-art-tab i {
+  display: none;
+}
+form.wildsea .ws-portrait-drawer {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: 0;
+  width: min(296px, 96vw);
+  max-height: 94vh;
+  overflow: auto;
+  border: 1px solid #b9a16a;
+  border-radius: 7px;
+  background: #f7f3e5;
+  color: #183528;
+  box-shadow: 0 10px 32px #0b1a10a6;
+  color-scheme: light;
+}
+form.wildsea .ws-portrait-drawer button {
+  clip-path: none;
+  border-radius: 4px;
+  min-height: 0;
+  height: auto;
+  padding: 7px 9px 4px;
+  font:
+    500 19px/1.1 Teko,
+    sans-serif;
+  letter-spacing: 0.03em;
+  background: #fffaf0;
+  color: #213e32;
+  border: 1px solid #afa892;
+  cursor: pointer;
+  margin: 0;
+}
+form.wildsea .ws-portrait-drawer button:hover {
+  box-shadow: inset 0 0 0 2px #bc904f;
+}
+form.wildsea .ws-portrait-drawer .ws-art-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background:
+    linear-gradient(90deg, #122f26f5, #18382eb0),
+    linear-gradient(135deg, #1b422f, #887442);
+  color: #fff9e6;
+  padding: 10px 14px;
+  border-bottom: 2px solid #bda06a;
+}
+form.wildsea .ws-art-title strong {
+  font:
+    500 25px/1 Teko,
+    sans-serif;
+  overflow-wrap: anywhere;
+  text-transform: uppercase;
+}
+form.wildsea .ws-art-title button {
+  background: none;
+  color: #fff;
+  border: none;
+  width: 26px;
+  font: 22px/1 system-ui;
+  padding: 2px;
+}
+form.wildsea .ws-portrait-drawer button.ws-art-view {
+  cursor: zoom-in;
+  background: radial-gradient(ellipse at top, #fffef6, #e2d9bc), #faf6e6;
+  width: 100%;
+  border: 0;
+  display: block;
+  padding: 7px;
+}
+form.wildsea .ws-portrait-drawer .ws-art-view img {
+  display: block;
+  object-fit: contain;
+  height: clamp(150px, 39vh, 390px);
+  width: 100%;
+  border: none;
+  filter: drop-shadow(0 4px 5px #293e3433);
+}
+form.wildsea .ws-art-controls {
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+  border-top: 1px solid #bca576;
+}
+form.wildsea .ws-choices,
+form.wildsea .ws-path {
+  display: flex;
+  gap: 6px;
+}
+form.wildsea .ws-choices button {
+  flex: 1;
+}
+form.wildsea .ws-art-controls summary {
+  cursor: pointer;
+  font: 13px system-ui;
+}
+form.wildsea .ws-art-controls label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #ccc6ac;
+  padding-top: 10px;
+  font: 600 13px system-ui;
+  color: #294236;
+}
+form.wildsea .ws-art-controls :is(input, select) {
+  background: #fffef9;
+  color: #183528;
+  border: 1px solid #918f79;
+  border-radius: 4px;
+  font: 14px system-ui;
+  padding: 5px 8px;
+  clip-path: none;
+  height: 32px;
+  min-width: 0;
+}
+form.wildsea .ws-art-controls select {
+  width: 54%;
+}
+form.wildsea .ws-path {
+  margin-top: 7px;
+}
+form.wildsea .ws-path button {
+  width: auto;
+}
+form.wildsea .ws-identity {
+  flex: none;
+  min-width: 0;
+}
+form.wildsea .ws-nameplate input#name {
+  box-shadow: none;
+}
+form.wildsea .ws-nameplate input#name:focus {
+  box-shadow: inset 0 0 0 2px #deb866;
+}
+
+.image-popout .window-header .ws-show-art {
+  height: 24px;
+  min-height: 0;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  width: auto;
+  padding: 0 8px;
+  border-radius: 4px;
+  border: 1px solid #c4aa77;
+  background: #214436;
+  color: #fff7db;
+  font: 600 12px system-ui;
+  cursor: pointer;
+}
+.image-popout .window-header .ws-show-art:hover {
+  background: #3e6954;
+}

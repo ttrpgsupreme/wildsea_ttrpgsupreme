@@ -35,6 +35,12 @@ The Shipyard lists accessible designs, fittings and undercrew from the world’s
 
 Older public release URLs have been retired. Use the latest manifest above. Contributors working from an older clone should save local edits separately and clone the repository again to avoid reintroducing removed files.
 
+## Character and ship portraits
+
+On an existing sheet, choose **Edit portrait** under the name. Browse Foundry files or enter an image path. Saving changes only the actor’s portrait. File browsing depends on the permissions your GM has granted.
+
+Use **Sheet layout** to switch between Drawer, Panorama and Full figure. Your browser remembers the choice separately for characters and ships. Click the portrait to enlarge it. The GM can then choose **Show to everyone**.
+
 ## Crew Journal
 
 Open **Journals → Crew Journal** or use the compass under Token controls. Select the ship in the header. The journal works directly with your actors, so you don’t need to create a journal entry. Character and ship creation stay on their respective sheets.
