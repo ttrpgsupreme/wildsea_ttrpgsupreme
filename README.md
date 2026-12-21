@@ -56,7 +56,7 @@ On **Chart**, ship owners can mark discoveries, attach notes and Foundry documen
 
 Please support the creators through [Mythworks](https://www.myth.works/). Use only materials you are entitled to use. This project grants no permission to redistribute the books, their artwork or extracted content. Keep personal imports and private compendiums out of public repositories and release archives.
 
-The Foundry system manifest credits demondownload, Max Schreifels and Dan Stricoff. Credit for the original code and third-party components remains with their respective authors.
+[TTRPG Supreme](https://github.com/ttrpgsupreme) maintains this edition. Earlier versions credited demondownload, Max Schreifels and Dan Stricoff. Credit for the original code and third-party components remains with their respective authors.
 
 ## Reporting issues
 
