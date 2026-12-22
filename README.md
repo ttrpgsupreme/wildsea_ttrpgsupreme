@@ -35,13 +35,9 @@ The Shipyard lists accessible designs, fittings and undercrew from the world’s
 
 Older public release URLs have been retired. Use the latest manifest above. Contributors working from an older clone should save local edits separately and clone the repository again to avoid reintroducing removed files.
 
-## Battle maps
+## Scenes created in 0.7.0
 
-As GM, open **Scenes → Wildsea Maps**, choose a map and click **Create Scene**. Each click creates a new inactive scene. Activate it from the Scenes directory when you're ready. The maps have no walls or lights, and token vision starts off.
-
-Choose **Crown Crossing** for a treetop junction, **Sawprow** for boarding actions, **Common Floor** for an empty timber surface, **Hanging Wharf** for a trading platform or **Drowned Courtyard** for overgrown ruins.
-
-All five are original AI-generated, gridless WebP backgrounds in `systems/wildsea/assets/maps/`. Each measures 1536 × 1024 pixels. The optional Foundry grid fits 24 × 16 squares at 64 pixels each. The maps work without the private library.
+Version 0.7.1 removes the Wildsea Maps picker and its bundled images. Before updating, copy any backgrounds and thumbnails you use from `Data/systems/wildsea/assets/maps/` into a folder you control outside the system. Update the paths on existing scenes to keep your tokens, walls and notes in place. You can also recover the images from the [0.7.0 release](https://github.com/ttrpgsupreme/wildsea_ttrpgsupreme/releases/tag/v0.7.0).
 
 ## Pause screen
 
